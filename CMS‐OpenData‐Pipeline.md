@@ -1,5 +1,14 @@
 ## Overview
 
+[CMS Open Data](https://opendata.cern.ch/) has immense potential for the researchers outside the collaboration. They can exploit the scientific potential of these data and also test out novel ideas with an actual detector setup. CMS Open Data includes collision as well as their simulated datasets, which allows researchers to perform different analyses and even search for new physics. The collaboration can also test out novel ideas and improve the current methods of particle detection and reconstruction.
+
+<br>
+
+Majority of primary datasets of CMS Open Data are in the AOD or miniAOD format. AOD has an unique data structure which stores a lot of information from proton-proton collisions, some of which might not be required for a specific physics analyses. miniAOD has a simpler structure than AOD but still contains a lot of high-level information. This makes it difficult for someone outside the collaboration to work with the AOD or the miniAOD sturcture and perform analyses. AODs retain a large amount of low level information necessary for development of algorithms. Typically in analysis level nanoAODs are preferred. 
+
+<br>
+
+Our pipeline aims to deliver a much simpler format, the **FunAOD**, which is similar to nanoAOD in structure, a flat Ntuple, but has even lesser information due to it's focus optimizing size and analysis speed. It only contains the necessary observables for higher level physics objects. But if one wishes, they can add more information by modifying the EDAnalyzer. As the name suggests, our aim is to make particle physics fun.
 
 ## Design
 
@@ -10,8 +19,6 @@
 - The pipeline consists of a AOD for Run 1 and miniAOD for Run 2 as an input file. 
 - An EDAnalyzer module is written to write out all the necessary information required for the physics analysis to a flat Ntuple file called **FunAOD** that can be used for further physics analysis. 
 - A CMS configuration file loads all the required modules necessary for producing the FunAOD.
-
-<br>
 
 ### EDAnalyzer: AOD2FunAOD
 
