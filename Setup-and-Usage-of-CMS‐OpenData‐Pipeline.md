@@ -2,7 +2,7 @@ The CMS-OpenData-Pipeline is developed by the Experimental High Energy Physics g
 
 # Setting up and the pipeline in the Docker container
 
-To set up the CMS-OpenData-Pipeline in the docker container, clone the GitHub repository onto the Docker container. The repository should be cloned into the /code/CMSSW_5_3_32/src/ directory in the Docker container. The following command shall clone the repository:
+To set up the CMS-OpenData-Pipeline in the docker container, clone the GitHub repository onto the Docker container. The repository should be cloned into the `/code/CMSSW_5_3_32/src/` directory in the Docker container. The following command shall clone the repository:
 
 ```bash
 git clone https://github.com/phazarik/CMS-OpenData-analysis.git
@@ -32,7 +32,7 @@ This will run the python file and produce an FunAOD named testoutput.root. This 
 
 > **Note:** To run over all events, set `nEvents=-1`
 
-Congratulations, we’ve now successfully created the first FunAOD containing __muon__ information of 5000 events from a **DYJetsToLL** simulated sample. Now, let’s take this FunAOD out of the docker container to the local machine. (ROOT doesn’t really work in the docker container, so it’s better to have in the local machine).
+Congratulations, we’ve now successfully created the first FunAOD containing _muon_ information of 5000 events from a **DYJetsToLL** simulated sample. Now, let’s take this FunAOD out of the docker container to the local machine. (ROOT doesn’t really work in the docker container, so it’s better to have in the local machine).
 
 # Example - Plotting the $\mu^{+}\mu^{-}$ invariant mass 
 
