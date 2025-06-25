@@ -8,7 +8,7 @@ Majority of primary datasets of CMS Open Data are in the AOD or miniAOD format. 
 
 <br>
 
-Our pipeline aims to deliver a much simpler format, the **FunAOD**, which is similar to nanoAOD in structure, a flat Ntuple, but has even lesser information due to it's focus optimizing size and analysis speed. It only contains the necessary observables for higher level physics objects. But if one wishes, they can add more information by modifying the EDAnalyzer. As the name suggests, our aim is to make particle physics fun.
+Our pipeline aims to deliver a much simpler format, the **FunAOD**, which is similar to nanoAOD in structure, a flat Ntuple, but has even lesser information due to it's focus on optimizing size and analysis speed. It only contains the necessary observables for higher level physics objects. But if one wishes, they can add more information by modifying the EDAnalyzer. As the name suggests, our aim is to make particle physics fun.
 
 ## Design
 
