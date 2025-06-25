@@ -67,6 +67,11 @@ root --web=off
 
 6. You shall get a plot like shown below once you run the script.
 
-<p align="center"> <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png" alt="dimuon" height="400"></p>
+<figure style="text-align: center;">
+  <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png?raw=true" alt="dimuon" height="400">
+  <figcaption>Figure: Invariant mass distribution of dimuon events.</figcaption>
+</figure>
+
+That’s it, we’ve now plotted the $\mu^{+}\mu^{-}$ mass using the CMS-OpenData-Pipeline. Fun, isn’t it? One can thus do even more complex analyses using the CMS-OpenData-Pipeline.
  
 
