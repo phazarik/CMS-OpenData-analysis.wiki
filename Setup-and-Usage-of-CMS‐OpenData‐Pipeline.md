@@ -71,8 +71,6 @@ root --web=off
   <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png?raw=true" alt="dimuon" height="350">
 </p>
 
-<br>
-
 <p align="center">
 Figure: Invariant mass distribution of dimuon events.
 </p>
