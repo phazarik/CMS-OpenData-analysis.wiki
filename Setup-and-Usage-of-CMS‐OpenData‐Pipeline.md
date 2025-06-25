@@ -34,5 +34,5 @@ This will run the python file and produce an FunAOD named testoutput.root. This 
 
 Congratulations, we’ve now successfully created the first FunAOD containing __muon__ information of 5000 events from a **DYJetsToLL** simulated sample. Now, let’s take this FunAOD out of the docker container to the local machine. (ROOT doesn’t really work in the docker container, so it’s better to have in the local machine).
 
-
+# Example - Plotting the $\mu^{+}\mu^{-}$ invariant mass 
 
