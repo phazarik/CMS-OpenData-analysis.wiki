@@ -2,7 +2,7 @@
 
 This guide shall discuss how to set up the docker container for `CMSSW_5_3_32` and `CMSSW_7_6_7`. For installing the Docker engine in your local machine, a more thorough guide can be found in the [manual](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/Manual.pdf) or visit the Docker [website](https://docs.docker.com/engine/install/).
 
-<h1 align="left"> Setting up the Docker container: CMSSW_5_3_32 </h1>
+<h2 align="left"> Setting up the Docker container: CMSSW_5_3_32 </h2>
 
 The `CMSSW_5_3_32` container image is available on [DockerHub](https://hub.docker.com/r/cmsopendata/cmssw_5_3_32-slc6_amd64_gcc472). The installation process for the software environment is discussed below:
 
@@ -39,7 +39,7 @@ alias c532="docker start -i CMSSW_5_3_32"
 ```
 > Now, one just has to use the command `c532` to start the docker container.
 
-<h1 align="left"> Setting up the Docker container: CMSSW_7_6_7 </h1>
+<h2 align="left"> Setting up the Docker container: CMSSW_7_6_7 </h2>
 
 The `CMSSW_7_6_7` container image is available on [DockerHub](https://hub.docker.com/r/cmsopendata/cmssw_7_6_7-slc6_amd64_gcc493). The installation process for the software environment is discussed below:
 
