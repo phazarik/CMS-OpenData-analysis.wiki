@@ -72,7 +72,7 @@ root --web=off
   <figcaption>Figure: Invariant mass distribution of dimuon events.</figcaption>
 </figure>
 
-<br><br>
+<br>
 
 That’s it, we’ve now plotted the $\mu^{+}\mu^{-}$ mass using the CMS-OpenData-Pipeline. Fun, isn’t it? One can thus do even more complex analyses using the CMS-OpenData-Pipeline.
  
