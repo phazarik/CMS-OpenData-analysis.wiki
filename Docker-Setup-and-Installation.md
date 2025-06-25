@@ -22,7 +22,7 @@ docker run -it --name CMSSW_5_3_32 -P -p 5902:5902 -p 6080:6080 -v $workpath/cms
 ```
 4. The name given to the container is `CMSSW_5_3_32`. After the fetching is done one shall be able to access the CMS offline software environment from here.
 
-> **Note:** Once one uses the `exit` command or closes the terminal mistakenly (which we alldo a lot of times), the Docker container needs to be started again.
+> **Note:** Once one uses the `exit` command or closes the terminal mistakenly (which we all do a lot of times), the Docker container needs to be started again.
 
 5. To start the Docker container again:
 ```bash
@@ -35,7 +35,43 @@ or an alias in the `.bashrc` (or your shell's read-command file) file. Locate th
 in the `/home/` directory and add the following lines to the file: 
 
 ```bash
-alias c532="docker start -i CMSSW 5 3 32"
+alias c532="docker start -i CMSSW_5_3_32"
 ```
-Now, one just has to use the command `c532` to start the docker container.
+> Now, one just has to use the command `c532` to start the docker container.
 
+<h1 align="left"> Setting up the Docker container: CMSSW_7_6_7 </h1>
+
+The `CMSSW_7_6_7` container image is available on [DockerHub](https://hub.docker.com/r/cmsopendata/cmssw_7_6_7-slc6_amd64_gcc493). The installation process for the software environment is discussed below:
+
+1. Fetch the docker container on the local machine using:
+```bash
+docker pull cmsopendata/cmssw_7_6_7-slc6_amd64_gcc493
+```
+2. Now let's mount a common file area for sharing files between the docker container and the local machine:
+```bash
+export workpath=$PWD
+mkdir cmsopendata
+chmod -R 777 cmsopendata
+```
+3. Then to run the docker container using the following command:
+```bash
+docker run -it --name CMSSW_7_6_7 -P -p 5901:5901 -p 6081:6081 -v $workpath/cmsopendata:/code cmsopendata/cmssw_7_6_7-slc6_amd64_gcc493:latest /bin/bash
+```
+4. The name given to the container is `CMSSW_7_6_7`. After the fetching is done one shall be able to access the CMS offline software environment from here.
+
+> **Note:** Once one uses the `exit` command or closes the terminal mistakenly (which we all do a lot of times), the Docker container needs to be started again.
+
+5. To start the Docker container again:
+```bash
+docker start -i CMSSW_7_6_7
+``` 
+
+> **Note:** To start the docker container, one is compelled to type this command in their
+terminal over and over again. So, it is better if one makes a terminal shortcut command
+or an alias in the `.bashrc` (or your shell's read-command file) file. Locate the `.bashrc` file
+in the `/home/` directory and add the following lines to the file: 
+
+```bash
+alias c767="docker start -i CMSSW_7_6_7"
+```
+> Now, one just has to use the command `c767` to start the docker container.
