@@ -36,5 +36,37 @@ Congratulations, we’ve now successfully created the first FunAOD containing _m
 
 # Example - Plotting the $\mu^{+}\mu^{-}$ invariant mass 
 
-Now that we have created a FunAOD, let us make a dummy analyses using analysis files that can be found in the `AnalysisCodes` directory. There
+Now that we have created a FunAOD, let us make a dummy analysis using analysis files that can be found in the `AnalysisCodes` directory. A directory named `test_dimuon_mass` shall contain the a dummy analysis file. To run those files using ROOT in your local machine, do the following:
+
+1. Change directory to `test_dimuon_mass`.
+
+```bash
+cd AnalysisCodes/test_dimuon_mass/
+```
+
+2. Initialise the ROOT terminal using:
+```bash
+root --web=off
+``` 
+
+3. Compile the code from the ROOT terminal:
+```bash
+.L cmsAna.C+
+```
+
+4. Execute the driver file using:
+```bash
+.x driver.C
+```
+
+5. You can plot the $\mu^{+}\mu^{-}$ invariant mass by running the plotting script:
+
+```bash
+.x graphing.C
+```
+
+6. You shall get a plot like shown below once you run the script.
+
+<p align="center"> <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png" alt="dimuon"></p>
+ 
 
