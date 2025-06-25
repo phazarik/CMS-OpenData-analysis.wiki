@@ -30,9 +30,11 @@ cmsRun testntuple.py nEvents=5000 isData=False
 
 This will run the python file and produce an FunAOD named testoutput.root. This file can be accessed through TBrowser in ROOT.
 
-> **Note: ** To run over all events, set nEvents=-1
+> **Note:** To run over all events, set nEvents=-1
 
 Congratulations, we’ve now successfully created the first FunAOD containing __muon__ information of 5000 events from a **DYJetsToLL** simulated sample. Now, let’s take this FunAOD out of the docker container to the local machine. (ROOT doesn’t really work in the docker container, so it’s better to have in the local machine).
 
 # Example - Plotting the $\mu^{+}\mu^{-}$ invariant mass 
+
+Now that we have created a FunAOD, let us make a dummy analyses using analysis files that can be found in the `AnalysisCodes` directory. There
 
