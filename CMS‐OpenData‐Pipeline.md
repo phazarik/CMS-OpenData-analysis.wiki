@@ -2,6 +2,10 @@
 
 ## Design
 
+<p align="center"> 
+<img src="https://github.com/xondikoi03/Bachelor-Thesis/blob/main/Image_flow.png" alt="flow" height=300>
+</p>
+
 ## Requirements for the pipeline setup
 
 The CMS-OpenData-Pipeline has certain requirements:
