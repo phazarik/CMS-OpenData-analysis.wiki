@@ -3,8 +3,16 @@
 ## Design
 
 <p align="center"> 
-<img src="https://github.com/xondikoi03/Bachelor-Thesis/blob/main/Image_flow.png" alt="flow" height=400>
+<img src="https://github.com/xondikoi03/xondikoi03/blob/main/Resources/Flowchart.png" alt="flow" height=500>
 </p>
+
+- The pipeline consists of a AOD for Run 1 and miniAOD for Run 2 as an input file. 
+- An EDAnalyzer module is written to write out all the necessary information required for the physics analysis to a flat Ntuple file called **FunAOD** that can be used for further physics analysis. 
+- A CMS configuration file loads all the required modules necessary for producing the FunAOD.
+
+<br>
+
+To extract information from the complicated AOD data format, a module called EDAnalyzer is written that allow read-only acecss to the Event. It is written in C++.
 
 ## Requirements for the pipeline setup
 
