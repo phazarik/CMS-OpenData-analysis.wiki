@@ -1,6 +1,7 @@
 - [Home](https://github.com/phazarik/CMS-OpenData-analysis/wiki)
   - [Getting Started](https://github.com/phazarik/CMS-OpenData-analysis/wiki#-getting-started)
   - [Advanced Topics](https://github.com/phazarik/CMS-OpenData-analysis/wiki#-advanced-topics-)
+  - [Help us out](https://github.com/phazarik/CMS-OpenData-analysis/wiki#-help-us-out-)
 - [CMS-OpenData-Pipeline](https://github.com/phazarik/CMS-OpenData-analysis/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline)
   - [Overview]()
   - [Design]()
