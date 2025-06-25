@@ -1,6 +1,6 @@
 The CMS-OpenData-Pipeline is developed by the Experimental High Energy Physics group at IISER-Pune. The pipeline is capable of making custom Ntuples called **FunAODs** consisting of high-level physics objects (for e.g: electrons, muons, jets) from Run 1 AODs and Run 2 miniAODs.
 
-# Setting up and the pipeline in the Docker container
+## Setting up and the pipeline in the Docker container
 
 To set up the CMS-OpenData-Pipeline in the docker container, clone the GitHub repository onto the Docker container. The repository should be cloned into the `/code/CMSSW_5_3_32/src/` directory in the Docker container. The following command shall clone the repository:
 
@@ -8,7 +8,7 @@ To set up the CMS-OpenData-Pipeline in the docker container, clone the GitHub re
 git clone https://github.com/phazarik/CMS-OpenData-analysis.git
 ```
 
-# Making a FunAOD:
+## Making a FunAOD:
 
 Let us see how can we make a simple FunAOD:
 
@@ -34,7 +34,7 @@ This will run the python file and produce an FunAOD named testoutput.root. This 
 
 Congratulations, we’ve now successfully created the first FunAOD containing _muon_ information of 5000 events from a **DYJetsToLL** simulated sample. Now, let’s take this FunAOD out of the docker container to the local machine. (ROOT doesn’t really work in the docker container, so it’s better to have in the local machine).
 
-# Example - Plotting the $\mu^{+}\mu^{-}$ invariant mass 
+## Example - Plotting the $\mu^{+}\mu^{-}$ invariant mass 
 
 Now that we have created a FunAOD, let us make a dummy analysis using analysis files that can be found in the `AnalysisCodes` directory. A directory named `test_dimuon_mass` shall contain the a dummy analysis file. To run those files using ROOT in your local machine, do the following:
 
