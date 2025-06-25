@@ -10,7 +10,7 @@
     - [CMS configuration files](https://github.com/phazarik/CMS-OpenData-analysis/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#cms-configuration-files)
     - [The flat Ntuple: FunAOD](https://github.com/phazarik/CMS-OpenData-analysis/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#the-flat-ntuple-funaod)
 - [Setup and Installation](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Setup-and-Installation)
-  - [Requirements](https://github.com/phazarik/CMS-OpenData-analysis/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#-requirements-for-the-pipeline-setup-)
+  - [Requirements](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Setup-and-Installation#requirements-for-the-pipeline-setup)
   - [Docker container: CMSSW_5_3_32](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Setup-and-Installation#-setting-up-the-docker-container-cmssw_5_3_32-)
   - [Docker container: CMSSW_7_6_7](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Setup-and-Installation#-setting-up-the-docker-container-cmssw_7_6_7-)
 - [Usage and Application](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Usage-and-Application)
