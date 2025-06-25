@@ -8,4 +8,11 @@ Before you start using the CMS-OpenData-Pipeline to make **FunAODs**:
 - Also take a look at the [example](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Usage-and-Application#example---plotting-the-mumu--invariant-mass) plotting $\mu^{+}\mu^{-}$ invariant mass. 
  
 <h2 align="left"> Advanced Topics </h2> 
+- If you want to learn more about the CMS-OpenData-Pipeline, look more into the [Design]() section.
+- A more detailed [manual](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/Manual.pdf) about how to work with Run 1 AOD data is available.
+- To learn about CMS Open Data visit the CERN Open Data [website](https://opendata.cern.ch/)
 
+<h2 align="center"> Help us out! </h2>
+
+- If you find any bugs or feel like there needs to be any improvements, feel free to fork the repository and send us a pull request.
+- Reach us out at [prachurjya.hazarika@cern.ch](mailto:prachurjya.hazarika@cern.ch) or [raj.handique519@deccansociety.org](mailto:raj.handique519@deccansociety.org)
