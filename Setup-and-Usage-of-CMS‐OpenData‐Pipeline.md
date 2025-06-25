@@ -68,7 +68,7 @@ root --web=off
 6. You shall get a plot like shown below once you run the script.
 
 <figure style="text-align: center;">
-  <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png?raw=true" alt="dimuon" height="400">
+  <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png?raw=true" alt="dimuon" height="300">
   <figcaption>Figure: Invariant mass distribution of dimuon events.</figcaption>
 </figure>
 
