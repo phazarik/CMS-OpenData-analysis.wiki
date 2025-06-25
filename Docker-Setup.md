@@ -10,6 +10,6 @@ The `CMSSW_5_3_32` container image is available on [DockerHub](https://hub.docke
 
 1. Fetch the docker container on the local machine using:
 ```bash
-docker pull cmsopendata/cmssw 5 3 32-slc6 amd64 gcc472
+docker pull cmsopendata/cmssw_5_3_32-slc6_amd64_gcc472
 ```
 
