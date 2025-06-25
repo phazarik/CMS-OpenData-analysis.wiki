@@ -12,6 +12,7 @@ Before you start using the CMS-OpenData-Pipeline to make **FunAODs**:
 - If you want to learn more about the CMS-OpenData-Pipeline, look more into the [Design](https://github.com/phazarik/CMS-OpenData-analysis/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#design) section.
 - A more detailed [manual](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/Manual.pdf) about how to work with Run 1 AOD data is available.
 - To learn about CMS Open Data visit the CERN Open Data [website](https://opendata.cern.ch/)
+- Visit the [FAQ]()
 
 <h2 align="left"> Help us out! </h2>
 
