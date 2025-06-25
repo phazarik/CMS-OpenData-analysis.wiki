@@ -1,3 +1,3 @@
 <h1 align="left"> Docker Installation and Setup </h1>
 
-[Docker}(https://www.docker.com/) is a container tool that provides the user with a snapshot of a specific CMSSW version to work on your local machine without the requirement for lxplus or a CERN account. For **Run 1**, the docker container containing the `CMSSW_5_3_32` needs to be installed and for **Run 2**, the docker container containing the `CMSSW_7_6_7` needs to be installed.  
+[Docker](https://www.docker.com/) is a container tool that provides the user with a snapshot of a specific CMSSW version to work on your local machine without the requirement for lxplus or a CERN account. For **Run 1**, the docker container containing the `CMSSW_5_3_32` needs to be installed and for **Run 2**, the docker container containing the `CMSSW_7_6_7` needs to be installed.  
