@@ -67,6 +67,6 @@ root --web=off
 
 6. You shall get a plot like shown below once you run the script.
 
-<p align="center"> <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png" alt="dimuon" height="100"></p>
+<p align="center"> <img src="https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AnalysisCodes/test_dimuon_mass/test_dimu_mass.png" alt="dimuon" height="800"></p>
  
 
