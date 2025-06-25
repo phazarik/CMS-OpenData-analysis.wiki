@@ -1,3 +1,13 @@
+## Requirements for the pipeline setup
+
+The CMS-OpenData-Pipeline has certain requirements:
+
+1. Docker should be up and running in the local machine. Alternatively, CMS-OpenData Virtual Machine works as well. (It is recommended not to use the VM as it is painfully slow)
+2. CMS Offline Software Framework - [CMSSW](https://github.com/cms-sw/cmssw) should be set up in the docker container.
+3. MiniConda or AnaConda should be installed in your local system.
+4. ROOT(6.20 or higher) must be installed in the local machine.
+5. Linux-based systems are preferred, Windows systems are not recommended as docker has compatibility issues with Windows. 
+
 [Docker](https://www.docker.com/) is a container tool that provides the user with a snapshot of a specific CMSSW version to work on your local machine without the requirement for lxplus or a CERN account. For **Run 1**, the docker container containing the `CMSSW_5_3_32` needs to be installed and for **Run 2**, the docker container containing the `CMSSW_7_6_7` needs to be installed.  
 
 This guide shall discuss how to set up the docker container for `CMSSW_5_3_32` and `CMSSW_7_6_7`. For installing the Docker engine in your local machine, a more thorough guide can be found in the [manual](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/Manual.pdf) or visit the Docker [website](https://docs.docker.com/engine/install/).
